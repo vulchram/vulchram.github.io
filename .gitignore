@@ -7,6 +7,11 @@ _site/
 .jekyll-cache/
 .jekyll-metadata
 
+#nix flake setup ignore
+.envrc
+flake.nix
+flake.lock
+
 # Additional Ruby/bundler ignore for when you run: bundle install
 /vendor
 
