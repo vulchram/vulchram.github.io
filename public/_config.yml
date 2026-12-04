@@ -28,6 +28,7 @@ github_username:  vulchram
 
 # Build settings
 theme: jekyll-theme-minimal
+plugins:
   - jekyll-feed
 
 # Exclude from processing.
