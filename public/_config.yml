@@ -27,7 +27,7 @@ url: "https://vulchram.github.io" # the base hostname & protocol for your site, 
 github_username:  vulchram
 
 # Build settings
-theme: minima
+theme: jekyll-themes-minimal
 plugins:
   - jekyll-feed
 
