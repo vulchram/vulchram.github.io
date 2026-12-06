@@ -9,7 +9,7 @@ _site/
 
 #nix flake setup ignore
 .envrc
-flake.nix
+# flake.nix
 flake.lock
 
 # Additional Ruby/bundler ignore for when you run: bundle install

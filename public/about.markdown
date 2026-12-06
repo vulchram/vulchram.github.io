@@ -4,15 +4,15 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+Hello! I am a Computer Engineer currently based in Texas. 
+I graduated from the University of Texas at Dallas with my Bachelor's of Science a few months ago, and have been excited for an opportunity to work in my field.
+Currently, I am doing freelance work as a web designer while I look for a job. 
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+I am passionate about a variety of subjects, both technology related and not, but my focus has historically been on computer hardware, UI/UX design, and software infrastructure. Actually, my favorite part of studying Computer Engineering (rather than exclusively Electrical Engineering or Computer Science) was that I was allowed to explore all of these subjects, even though they are not directly connected.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+My ultimate goal is to move to the Netherlands, so I am prioritizing companies with offices there.
 
+This website is intended as a collection of major projects I have completed which are related to technology. 
 
-[jekyll-organization]: https://github.com/jekyll
+[email](gabbygeppert@gmail.com)
+[linkedin](https://linkedin.com/in/gabrielle-geppert-olivia)
